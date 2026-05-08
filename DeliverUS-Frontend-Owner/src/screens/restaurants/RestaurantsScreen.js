@@ -109,7 +109,6 @@ export default function RestaurantsScreen({ navigation, route }) {
     }
   }
 
-
   return (
     <FlatList
       style={styles.container}
